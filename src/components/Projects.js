@@ -13,10 +13,10 @@ const PROJECT_APP_CLASSES = {
   zawj: 'kotlin',
   dotfiles: 'hyprctl',
   'all-rounder': 'nextjs',
-  hotkeys: 'bash',
+  hotkeys: 'cargo',
 };
 
-const HAS_DIAGRAM = ['sfugue', 'jeb', 'zawj'];
+const HAS_DIAGRAM = ['sfugue', 'jeb', 'zawj', 'hotkeys'];
 
 export default function Projects() {
   const windows = projects.map((project) => ({

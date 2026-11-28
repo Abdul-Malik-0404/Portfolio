@@ -5,6 +5,7 @@ import { Package, Maximize2 } from 'lucide-react';
 import { HyprWorkspace } from './HyprWindow';
 
 const SKILL_PROJECTS = {
+  Rust: ['Hotkeys'],
   Python: ['sfugue', 'Jeb', 'All-rounder'],
   TypeScript: ['sfugue', 'Zawj', 'All-rounder'],
   JavaScript: ['Portfolio', 'All-rounder'],
@@ -16,7 +17,7 @@ const SKILL_PROJECTS = {
   HTML: ['Portfolio', 'Jeb'],
   CSS: ['Portfolio', 'Dotfiles'],
   'Linux (Arch)': ['Dotfiles', 'Hotkeys', 'sfugue'],
-  Git: ['sfugue', 'Jeb', 'Zawj', 'All-rounder'],
+  Git: ['sfugue', 'Jeb', 'Zawj', 'All-rounder', 'Hotkeys'],
   Docker: ['sfugue', 'Jeb'],
   'Kubernetes (KinD)': ['sfugue'],
   Prometheus: ['sfugue'],
@@ -40,7 +41,7 @@ const SKILL_PROJECTS = {
   Matplotlib: ['sfugue', 'ML Cert'],
 };
 
-const PROJECT_FILTERS = ['All', 'sfugue', 'Jeb', 'Zawj', 'All-rounder', 'Dotfiles'];
+const PROJECT_FILTERS = ['All', 'sfugue', 'Jeb', 'Zawj', 'All-rounder', 'Dotfiles', 'Hotkeys'];
 
 const skillsData = [
   {
@@ -49,6 +50,7 @@ const skillsData = [
     winTitle: 'pacman -Qs languages',
     title: 'Languages',
     items: [
+      'Rust',
       'Python',
       'TypeScript',
       'Kotlin',

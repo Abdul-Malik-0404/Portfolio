@@ -174,7 +174,7 @@ export default function Hero() {
               >
                 I&apos;m always open to collaborating on distributed systems,
                 AI/ML research, or full-stack applications. Feel free to reach
-                out about Python, TypeScript, WebRTC, Android development, or
+                out about Rust, Python, TypeScript, WebRTC, Android development, or
                 Arch Linux!
               </p>
 

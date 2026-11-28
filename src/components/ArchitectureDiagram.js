@@ -148,6 +148,54 @@ const ARCHITECTURES = {
         details: 'Autonomous Gemini agent workflows running in headless Tmux sessions monitored via mobile Mosh/SSH for auto-detecting and fixing build errors.'
       }
     ]
+  },
+  hotkeys: {
+    title: 'Hotkeys: Headless Daemon, IPC & Cross-Platform Native Injection',
+    description: 'Click any node to inspect the egui interface, IPC daemon architecture, and native OS injection pipelines.',
+    nodes: [
+      {
+        id: 'gui',
+        label: 'egui / eframe GUI Frontend',
+        icon: Smartphone,
+        color: 'var(--accent-cyan)',
+        details: 'Hardware-accelerated immediate-mode GUI. Features live click-to-record shortcut capture, special key dropdown (media/volume/F13–F24), conflict detection, and live test injection.'
+      },
+      {
+        id: 'ipc',
+        label: 'Daemon IPC Control Pipe',
+        icon: RefreshCw,
+        color: '#5af78e',
+        details: 'Inter-Process Communication channel connecting on-demand GUI windows with the headless background daemon, keeping memory consumption minimal.'
+      },
+      {
+        id: 'daemon',
+        label: 'Headless Background Daemon',
+        icon: Server,
+        color: 'var(--accent-yellow)',
+        details: 'Lightweight background process with system tray integration. Operates at ~0% idle CPU and minimal RAM while monitoring global hotkey events.'
+      },
+      {
+        id: 'engine',
+        label: 'Hotkey Engine & Dispatcher',
+        icon: Cpu,
+        color: 'var(--accent-magenta)',
+        details: 'Core routing engine that evaluates modifier chords, resolves key rule conflicts, and translates trigger events into target keystrokes or media actions.'
+      },
+      {
+        id: 'backend',
+        label: 'Native OS Backends (Win32 & macOS)',
+        icon: Terminal,
+        color: 'var(--accent-cyan)',
+        details: 'Platform abstraction: uses Win32 RegisterHotKey and SendInput on Windows; uses Carbon RegisterEventHotKey and Quartz CGEventPost on macOS.'
+      },
+      {
+        id: 'config',
+        label: 'Persistent TOML Config',
+        icon: Database,
+        color: '#5af78e',
+        details: 'Automatic thread-safe serialization and loading of user keybind mappings from OS standard configuration directories using serde and toml.'
+      }
+    ]
   }
 };
 

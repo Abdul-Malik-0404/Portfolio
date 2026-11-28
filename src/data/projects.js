@@ -61,12 +61,16 @@ Beyond the application itself, I engineered a complex Agentic AI Workflow using 
   {
     id: 'hotkeys',
     title: 'Hotkeys',
-    type: 'System Utility',
-    year: '2024',
-    description: 'Developed a set of keyboard shortcuts using C++ to emulate function keys on compact keyboards.',
-    about: 'Hotkeys is a lightweight system utility designed to improve productivity for users with compact (60% or 65%) keyboards. Written in C++, it operates at the system level to intercept specific key combinations and translate them into function key inputs, effectively restoring the missing functionality without adding input latency or significant resource overhead.',
-    techStack: ['C++', 'Windows API', 'System Programming'],
-    githubLink: 'https://github.com/Abdul-Malik-0404/hotkeys',
+    type: 'Cross-Platform Desktop App & System Utility',
+    year: '2024 – Present',
+    description: 'A lightweight cross-platform desktop application built with Rust and egui for managing global keybindings, media shortcuts, and synthetic key injection across Windows and macOS.',
+    about: `Hotkeys is a lightweight, cross-platform desktop application and system utility completely rewritten in Rust for managing global keyboard shortcuts, media playback keys, and synthetic key injection across Windows and macOS.
+
+Originally conceived to emulate missing function keys on compact 60%/65% keyboards, it has evolved into a robust shortcut manager featuring an immediate-mode GUI (egui / eframe), interactive click-to-record keybind mapping, and real-time conflict detection.
+
+Under the hood, Hotkeys runs a headless background daemon on Windows with an on-demand child GUI process communicating over IPC for ~0% idle CPU and minimal RAM overhead. It hooks directly into native OS APIs—Win32 RegisterHotKey and SendInput on Windows, and Carbon RegisterEventHotKey alongside Quartz CGEventPost on macOS—with persistent TOML configuration and automated multi-platform CI/CD release builds via GitHub Actions.`,
+    techStack: ['Rust', 'egui / eframe', 'Win32 API', 'macOS Quartz / Carbon', 'IPC', 'TOML'],
+    githubLink: 'https://github.com/Abdul-Malik-0404/Hotkeys',
     media: []
   }
 ];
